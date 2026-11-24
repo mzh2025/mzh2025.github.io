@@ -57,9 +57,10 @@ I am currently pursuing a Ph.D. degree in the [Department of Electrical and Elec
 
 # 🔧 Academic Services
 
-## 🔍 Journal Reviewer
+## 🔍 Reviewer
 - IEEE Transactions on Power Systems
 - IEEE Transactions on Smart Grid
+- IEEE Power & Energy Society General Meeting 2027
 - IEEE Transactions on Industrial Informatics
 - IEEE Transactions on Automation Science and Engineering
 - IEEE Transactions on Instrumentation and Measurement
