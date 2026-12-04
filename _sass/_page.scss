@@ -49,22 +49,14 @@
 }
 
 .page__content {
-  #about-me {
-    margin-top: -10em;
-
-    &:before {
-      content: '';
-      display: block;
-      position: relative;
-      width: 0;
-      height: 10em;
-      margin-top: -10em;
-    }
+  > h1:first-child,
+  > p:first-child {
+    margin-top: 0.25em;
   }
 
   h1 {
     margin-top: 1em;
-    padding-bottom: 0.5em;
+    padding-bottom: 0.45em;
     border-bottom: 1px solid $border-color;
   }
 
@@ -72,6 +64,9 @@
   li,
   dl {
     font-size: 1em;
+    line-height: 1.68;
+    text-align: justify;
+    text-justify: inter-word;
   }
 
   /* paragraph indents */
@@ -88,10 +83,12 @@
   }
 
   a {
-    text-decoration: underline;
+    color: $link-color;
+    text-decoration: none;
 
     &:hover {
-      text-decoration: underline;
+      color: $link-color-hover;
+      text-decoration: none;
 
       img {
         box-shadow: 0 0 10px rgba(#000, 0.25);
@@ -101,13 +98,13 @@
 
   dt {
     margin-top: 1em;
-    font-family: $sans-serif;
+    font-family: $global-font-family;
     font-weight: bold;
   }
 
   dd {
     margin-left: 1em;
-    font-family: $sans-serif;
+    font-family: $global-font-family;
     font-size: $type-size-6;
   }
 

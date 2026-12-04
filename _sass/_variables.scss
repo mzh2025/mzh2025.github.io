@@ -13,9 +13,11 @@ $paragraph-indent : false; // true, false (default)
 $indent-var : 0.5em;
 
 /* system typefaces */
-$serif : "Newsreader",
+$serif : "Source Serif 4",
+"Newsreader",
 "Noto Serif SC",
 Georgia,
+"Times New Roman",
 Times,
 serif;
 $sans-serif : "Source Sans 3",
@@ -50,7 +52,7 @@ serif;
 $garamond : Garamond,
 serif;
 
-$global-font-family : $sans-serif;
+$global-font-family : $serif;
 $header-font-family : $serif;
 $caption-font-family : $serif;
 
@@ -75,12 +77,12 @@ $darker-gray : mix(#000, $gray, 60%);
 $light-gray : mix(#fff, $gray, 50%);
 $lighter-gray : mix(#fff, $gray, 90%);
 
-$body-color : #fff;
-$background-color : #fff;
-$code-background-color : #fafafa;
+$body-color : #fdf8e4;
+$background-color : #fdf8e4;
+$code-background-color : #f8f1d8;
 $code-background-color-dark : $light-gray;
-$text-color : $dark-gray;
-$border-color : $lighter-gray;
+$text-color : #2c3137;
+$border-color : #e8dfc2;
 
 $primary-color : #7a8288;
 $success-color : #62c462;

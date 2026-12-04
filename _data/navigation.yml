@@ -1,13 +1,10 @@
-# main links links
+# main links
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
   - title: "Education"
-    url: "/#education"
+    url: "/education/"
 
   - title: "Research"
-    url: "/#research"
+    url: "/research/"
 
   - title: "Academic Services"
-    url: "/#academic-services"
+    url: "/academic-services/"
