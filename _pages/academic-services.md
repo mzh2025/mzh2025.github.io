@@ -10,16 +10,18 @@ author_profile: true
 ## Reviewer
 - IEEE Transactions on Power Systems
 - IEEE Transactions on Smart Grid
-- IEEE Power & Energy Society General Meeting 2027
 - IEEE Transactions on Industrial Informatics
 - IEEE Transactions on Automation Science and Engineering
 - IEEE Transactions on Instrumentation and Measurement
 - Electric Power Systems Research
 - International Journal of Electrical Power & Energy Systems
 - Sustainable Energy, Grids and Networks
+- Energy Conversion and Management X
+- Expert Systems With Applications
 - Measurement
 - Results in Engineering
 - Array
+- IEEE Power & Energy Society General Meeting (PESGM) 2027
 
 ## Teaching Assistant
 
